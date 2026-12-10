@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090c1b">
+<title>Universo · Zona Educacional</title>
+<link rel="stylesheet" href="universo.css">
+<script type="module" src="universo.js"></script>
+</head>
+<body>
+<header class="top wrap">
+<a class="identity" href="#universo"><span aria-hidden="true">✦</span> Zona Educacional</a>
+<nav aria-label="Navegação principal"><a href="#universo">Mapa estelar</a><a href="#acervo">Acervo</a><a href="https://github.com/zonaeducacional">GitHub ↗</a></nav>
+</header>
+<main class="wrap">
+<section id="universo" aria-labelledby="title">
+<div class="heading">
+<div><h1 id="title">Universo <em>Educacional</em></h1>
+<p>Escolha uma galáxia, visite um planeta e explore seus satélites.</p></div>
+<a href="#acervo" id="total" class="total">Consultar acervo ↓</a>
+</div>
+<div class="observatory">
+<div class="stage">
+<div id="sky" aria-label="Visualização tridimensional do universo"></div>
+<div id="markers"></div>
+<div class="stage-bar">
+<button type="button" id="back" hidden>← Voltar</button>
+<span id="location" role="status">Mapa do universo</span>
+</div>
+<div id="zoom" class="zoom" aria-label="Ajuste da visualização"><button type="button" id="zoom-out" aria-label="Afastar">−</button><button type="button" id="zoom-in" aria-label="Aproximar">+</button></div>
+<p id="hint" class="hint">Arraste para orbitar · role para aproximar</p>
+</div>
+<aside class="navigator" aria-labelledby="nav-title">
+<h2 id="nav-title" tabindex="-1">Galáxias</h2>
+<p id="nav-summary"></p>
+<div id="destinations"></div>
+</aside>
+</div>
+</section>
+<section id="acervo" aria-labelledby="acervo-title">
+<h2 id="acervo-title">Acervo de repositórios</h2>
+<p id="source-status" role="status">Carregando o acervo…</p>
+<div class="filters">
+<label>Buscar<input type="search" id="query" placeholder="Nome, descrição ou assunto"></label>
+<label>Galáxia<select id="theme"><option value="">Todas</option></select></label>
+<label>Tipo<select id="kind"><option value="">Todos</option><option value="original">Sem vínculo de fork</option><option value="fork">Forks</option><option value="archived">Arquivados</option></select></label>
+</div>
+<p id="results-status" role="status"></p>
+<div id="results"></div>
+<button type="button" id="more" hidden>Mostrar mais</button>
+</section>
+</main>
+<footer class="wrap"><a href="https://github.com/zonaeducacional?tab=repositories">Zona Educacional no GitHub ↗</a></footer>
+</body>
+</html>
